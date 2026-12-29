@@ -102,13 +102,8 @@ I am particularly interested in backend engineering, application security, and b
 
 ---
 
-## `> contribution_activity`
+![](https://raw.githubusercontent.com/Satyaki7/Satyaki7/output/github-contribution-grid-snake.gif)
 
-### Watch the contributions come alive.
-
-![GitHub Contribution Snake](https://raw.githubusercontent.com/Satyaki7/Satyaki7/output/github-contribution-grid-snake.gif)
-
-### 3D Contribution Graph
 
 ![](./profile-3d-contrib/profile-night-green.svg)
 
