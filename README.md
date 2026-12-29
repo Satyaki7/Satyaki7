@@ -46,43 +46,44 @@ I am particularly interested in backend engineering, application security, and b
 
 ---
 
+ 
 ## `> tech_stack`
 
 ### Programming Languages
 
-\<p>
-\<img src="[https://img.shields.io/badge/Python-101010?style=for-the-badge&logo=python&logoColor=F5C542](https://img.shields.io/badge/Python-101010?style=for-the-badge\&logo=python\&logoColor=F5C542)"/>
-\<img src="[https://img.shields.io/badge/Java-101010?style=for-the-badge&logo=openjdk&logoColor=F5C542](https://img.shields.io/badge/Java-101010?style=for-the-badge\&logo=openjdk\&logoColor=F5C542)"/>
-\<img src="[https://img.shields.io/badge/JavaScript-101010?style=for-the-badge&logo=javascript&logoColor=F5C542](https://img.shields.io/badge/JavaScript-101010?style=for-the-badge\&logo=javascript\&logoColor=F5C542)"/>
-\<img src="[https://img.shields.io/badge/TypeScript-101010?style=for-the-badge&logo=typescript&logoColor=F5C542](https://img.shields.io/badge/TypeScript-101010?style=for-the-badge\&logo=typescript\&logoColor=F5C542)"/>
-\<img src="[https://img.shields.io/badge/Rust-101010?style=for-the-badge&logo=rust&logoColor=F5C542](https://img.shields.io/badge/Rust-101010?style=for-the-badge\&logo=rust\&logoColor=F5C542)"/>
-\<img src="[https://img.shields.io/badge/C-101010?style=for-the-badge&logo=c&logoColor=F5C542](https://img.shields.io/badge/C-101010?style=for-the-badge\&logo=c\&logoColor=F5C542)"/>
-\</p>
+![Python](https://img.shields.io/badge/Python-101010?style=for-the-badge&logo=python&logoColor=F5C542)
+![Java](https://img.shields.io/badge/Java-101010?style=for-the-badge&logo=openjdk&logoColor=F5C542)
+![JavaScript](https://img.shields.io/badge/JavaScript-101010?style=for-the-badge&logo=javascript&logoColor=F5C542)
+![TypeScript](https://img.shields.io/badge/TypeScript-101010?style=for-the-badge&logo=typescript&logoColor=F5C542)
+![Rust](https://img.shields.io/badge/Rust-101010?style=for-the-badge&logo=rust&logoColor=F5C542)
+![C](https://img.shields.io/badge/C-101010?style=for-the-badge&logo=c&logoColor=F5C542)
 
 ### Frameworks & Libraries
 
-\<p>
-\<img src="[https://img.shields.io/badge/Next.js-101010?style=for-the-badge&logo=nextdotjs&logoColor=F5C542](https://img.shields.io/badge/Next.js-101010?style=for-the-badge\&logo=nextdotjs\&logoColor=F5C542)"/>
-\<img src="[https://img.shields.io/badge/React-101010?style=for-the-badge&logo=react&logoColor=F5C542](https://img.shields.io/badge/React-101010?style=for-the-badge\&logo=react\&logoColor=F5C542)"/>
-\<img src="[https://img.shields.io/badge/FastAPI-101010?style=for-the-badge&logo=fastapi&logoColor=F5C542](https://img.shields.io/badge/FastAPI-101010?style=for-the-badge\&logo=fastapi\&logoColor=F5C542)"/>
-\<img src="[https://img.shields.io/badge/Spring_Boot-101010?style=for-the-badge&logo=springboot&logoColor=F5C542](https://img.shields.io/badge/Spring_Boot-101010?style=for-the-badge\&logo=springboot\&logoColor=F5C542)"/>
-\<img src="[https://img.shields.io/badge/Express.js-101010?style=for-the-badge&logo=express&logoColor=F5C542](https://img.shields.io/badge/Express.js-101010?style=for-the-badge\&logo=express\&logoColor=F5C542)"/>
-\<img src="[https://img.shields.io/badge/Flutter-101010?style=for-the-badge&logo=flutter&logoColor=F5C542](https://img.shields.io/badge/Flutter-101010?style=for-the-badge\&logo=flutter\&logoColor=F5C542)"/>
-\</p>
+![Next.js](https://img.shields.io/badge/Next.js-101010?style=for-the-badge&logo=nextdotjs&logoColor=F5C542)
+![React](https://img.shields.io/badge/React-101010?style=for-the-badge&logo=react&logoColor=F5C542)
+![FastAPI](https://img.shields.io/badge/FastAPI-101010?style=for-the-badge&logo=fastapi&logoColor=F5C542)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-101010?style=for-the-badge&logo=springboot&logoColor=F5C542)
+![Express.js](https://img.shields.io/badge/Express.js-101010?style=for-the-badge&logo=express&logoColor=F5C542)
+![Flutter](https://img.shields.io/badge/Flutter-101010?style=for-the-badge&logo=flutter&logoColor=F5C542)
 
 ### Databases & ORM
 
-\<p>
-\<img src="[https://img.shields.io/badge/PostgreSQL-101010?style=for-the-badge&logo=postgresql&logoColor=F5C542](https://img.shields.io/badge/PostgreSQL-101010?style=for-the-badge\&logo=postgresql\&logoColor=F5C542)"/>
-\<img src="[https://img.shields.io/badge/Prisma-101010?style=for-the-badge&logo=prisma&logoColor=F5C542](https://img.shields.io/badge/Prisma-101010?style=for-the-badge\&logo=prisma\&logoColor=F5C542)"/>
-\<img src="[https://img.shields.io/badge/SQLite-101010?style=for-the-badge&logo=sqlite&logoColor=F5C542](https://img.shields.io/badge/SQLite-101010?style=for-the-badge\&logo=sqlite\&logoColor=F5C542)"/>
-\<img src="[https://img.shields.io/badge/Drift-101010?style=for-the-badge&logo=flutter&logoColor=F5C542](https://img.shields.io/badge/Drift-101010?style=for-the-badge\&logo=flutter\&logoColor=F5C542)"/>
-\</p>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-101010?style=for-the-badge&logo=postgresql&logoColor=F5C542)
+![Prisma](https://img.shields.io/badge/Prisma-101010?style=for-the-badge&logo=prisma&logoColor=F5C542)
+![SQLite](https://img.shields.io/badge/SQLite-101010?style=for-the-badge&logo=sqlite&logoColor=F5C542)
+![Drift](https://img.shields.io/badge/Drift-101010?style=for-the-badge&logo=flutter&logoColor=F5C542)
 
 ### Tools & Platforms
 
-\<p> \<img src="[https://img.shields.io/badge/Git-101010?style=for-the-badge&logo=git&logoColor=F5C542](https://img.shields.io/badge/Git-101010?style=for-the-badge\&logo=git\&logoColor=F5C542)"/> \<img src="[https://img.shields.io/badge/GitHub-101010?style=for-the-badge&logo=github&logoColor=F5C542](https://img.shields.io/badge/GitHub-101010?style=for-the-badge\&logo=github\&logoColor=F5C542)"/> \<img src="[https://img.shields.io/badge/Linux-101010?style=for-the-badge&logo=linux&logoColor=F5C542](https://img.shields.io/badge/Linux-101010?style=for-the-badge\&logo=linux\&logoColor=F5C542)"/> \<img src="[https://img.shields.io/badge/Docker-101010?style=for-the-badge&logo=docker&logoColor=F5C542](https://img.shields.io/badge/Docker-101010?style=for-the-badge\&logo=docker\&logoColor=F5C542)"/> \<img src="[https://img.shields.io/badge/Postman-101010?style=for-the-badge&logo=postman&logoColor=F5C542](https://img.shields.io/badge/Postman-101010?style=for-the-badge\&logo=postman\&logoColor=F5C542)"/> \<img src="[https://img.shields.io/badge/VS_Code-101010?style=for-the-badge&logo=visualstudiocode&logoColor=F5C542](https://img.shields.io/badge/VS_Code-101010?style=for-the-badge\&logo=visualstudiocode\&logoColor=F5C542)"/> \</p>
+![Git](https://img.shields.io/badge/Git-101010?style=for-the-badge&logo=git&logoColor=F5C542)
+![GitHub](https://img.shields.io/badge/GitHub-101010?style=for-the-badge&logo=github&logoColor=F5C542)
+![Linux](https://img.shields.io/badge/Linux-101010?style=for-the-badge&logo=linux&logoColor=F5C542)
+![Docker](https://img.shields.io/badge/Docker-101010?style=for-the-badge&logo=docker&logoColor=F5C542)
+![Postman](https://img.shields.io/badge/Postman-101010?style=for-the-badge&logo=postman&logoColor=F5C542)
+![VS Code](https://img.shields.io/badge/VS_Code-101010?style=for-the-badge&logo=visualstudiocode&logoColor=F5C542)
 
+---
 ---
 
 ## `> featured_projects`
