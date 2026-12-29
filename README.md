@@ -1,18 +1,13 @@
-
-
-\<div align="center">
-
+ 
 # SATYAKI DAS
 
 ### `Building. Breaking. Learning. Repeating.`
 
 **Software Developer | Backend Engineering | Cybersecurity Enthusiast**
 
-
-\
-
-
-\</div>
+[![GitHub](https://img.shields.io/badge/GitHub-Satyaki7-F5C542?style=for-the-badge&logo=github&logoColor=F5C542&labelColor=101010)](https://github.com/Satyaki7)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-F5C542?style=for-the-badge&logo=linkedin&logoColor=F5C542&labelColor=101010)](https://www.linkedin.com/in/satyaki-das7)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-F5C542?style=for-the-badge&logo=googlechrome&logoColor=F5C542&labelColor=101010)](https://satyaki-das.me)
 
 ---
 
@@ -46,7 +41,6 @@ I am particularly interested in backend engineering, application security, and b
 
 ---
 
- 
 ## `> tech_stack`
 
 ### Programming Languages
@@ -84,65 +78,52 @@ I am particularly interested in backend engineering, application security, and b
 ![VS Code](https://img.shields.io/badge/VS_Code-101010?style=for-the-badge&logo=visualstudiocode&logoColor=F5C542)
 
 ---
----
 
 ## `> featured_projects`
 
-| Project                     | Description                                            | Technologies                  |
-| :-------------------------- | :----------------------------------------------------- | :---------------------------- |
-| **XSS.PROBE**               | Browser extension for XSS detection and DOM protection | React, WXT, TypeScript        |
-| **Resume Tailor**           | AI-powered, job-specific resume customization          | Next.js, FastAPI, PostgreSQL  |
-| **CyberNix Nexus**          | Competitive programming leaderboard                    | Next.js, Prisma, PostgreSQL   |
-| **Personal Assistant Mark** | AI-powered personal assistant with memory              | Python, LangChain, ChromaDB   |
-| **DevTodo**                 | AI-powered task planning application                   | Flutter, Dart, Drift          |
-| **Ticketing API**           | Backend ticketing system with authentication and RBAC  | Java, Spring Boot, PostgreSQL |
+| Project | Description | Technologies |
+|:---|:---|:---|
+| **XSS.PROBE** | Browser extension for XSS detection and DOM protection | React, WXT, TypeScript |
+| **Resume Tailor** | AI-powered, job-specific resume customization | Next.js, FastAPI, PostgreSQL |
+| **CyberNix Nexus** | Competitive programming leaderboard | Next.js, Prisma, PostgreSQL |
+| **Personal Assistant Mark** | AI-powered personal assistant with memory | Python, LangChain, ChromaDB |
+| **DevTodo** | AI-powered task planning application | Flutter, Dart, Drift |
+| **Ticketing API** | Backend ticketing system with authentication and RBAC | Java, Spring Boot, PostgreSQL |
 
 ---
 
 ## `> github_stats`
 
-\<div align="center">
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Satyaki7&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=F5C542&text_color=E6D9A8&icon_color=F5C542&ring_color=F5C542)
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Satyaki7&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=F5C542&text_color=E6D9A8&icon_color=F5C542&ring_color=F5C542](https://github-readme-stats.vercel.app/api?username=Satyaki7\&show_icons=true\&hide_border=true\&bg_color=0D0D0D\&title_color=F5C542\&text_color=E6D9A8\&icon_color=F5C542\&ring_color=F5C542)"/>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Satyaki7&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=F5C542&text_color=E6D9A8)
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Satyaki7&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=F5C542&text_color=E6D9A8](https://github-readme-stats.vercel.app/api/top-langs/?username=Satyaki7\&layout=compact\&hide_border=true\&bg_color=0D0D0D\&title_color=F5C542\&text_color=E6D9A8)"/>
-
-\<img width="70%" src="[https://streak-stats.demolab.com?user=Satyaki7&theme=dark&hide_border=true&background=0D0D0D&ring=F5C542&fire=F5C542&currStreakLabel=F5C542&sideLabels=E6D9A8&dates=999999](https://streak-stats.demolab.com?user=Satyaki7\&theme=dark\&hide_border=true\&background=0D0D0D\&ring=F5C542\&fire=F5C542\&currStreakLabel=F5C542\&sideLabels=E6D9A8\&dates=999999)"/>
-
-\</div>
+![GitHub Streak](https://streak-stats.demolab.com?user=Satyaki7&theme=dark&hide_border=true&background=0D0D0D&ring=F5C542&fire=F5C542&currStreakLabel=F5C542&sideLabels=E6D9A8&dates=999999)
 
 ---
 
 ## `> contribution_activity`
 
-\<div align="center">
-
 ### Watch the contributions come alive.
 
-\<img src="[https://raw.githubusercontent.com/Satyaki7/Satyaki7/output/github-contribution-grid-snake.gif](https://raw.githubusercontent.com/Satyaki7/Satyaki7/output/github-contribution-grid-snake.gif)" width="100%" alt="GitHub contribution snake animation"/>
+![GitHub Contribution Snake](https://raw.githubusercontent.com/Satyaki7/Satyaki7/output/github-contribution-grid-snake.gif)
 
 ### 3D Contribution Graph
 
-\<img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D GitHub contribution graph"/>
-
-\</div>
+![](./profile-3d-contrib/profile-night-green.svg)
 
 ---
 
 ## `> connect_with_me`
 
-\<div align="center">
-
 **Always open to learning, collaborating, and building interesting things.**
 
-
-\
-
+[![GitHub](https://img.shields.io/badge/GitHub-101010?style=for-the-badge&logo=github&logoColor=F5C542)](https://github.com/Satyaki7)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-101010?style=for-the-badge&logo=linkedin&logoColor=F5C542)](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/)
+[![Portfolio](https://img.shields.io/badge/Website-101010?style=for-the-badge&logo=googlechrome&logoColor=F5C542)](https://satyaki-das.me)
 
 ---
 
 *"Consistency beats intensity. Keep building."*
 
-\<img src="[https://komarev.com/ghpvc/?username=Satyaki7&style=flat-square&color=F5C542&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=Satyaki7\&style=flat-square\&color=F5C542\&label=PROFILE+VIEWS)" />
-
-\</div>
+![Profile Views](https://komarev.com/ghpvc/?username=Satyaki7&style=flat-square&color=F5C542&label=PROFILE+VIEWS)
