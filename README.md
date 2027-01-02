@@ -220,9 +220,6 @@ Building an asynchronous backend service for AI inference.
 
 ## `> github_stats`
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Satyaki7&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=F5C542&text_color=E6D9A8&icon_color=F5C542&ring_color=F5C542)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Satyaki7&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=F5C542&text_color=E6D9A8)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=Satyaki7&theme=dark&hide_border=true&background=0D0D0D&ring=F5C542&fire=F5C542&currStreakLabel=F5C542&sideLabels=E6D9A8&dates=999999)
 
