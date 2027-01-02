@@ -22,8 +22,7 @@ jobs:
         with:
           github_user_name: Satyaki7
           outputs: |
-            dist/github-contribution-grid-snake.gif?color_snake=%23F5C542&color_background=%230D0D0D
-
+            dist/github-contribution-grid-snake.gif?color_snake=%23F5C542&color_dots=%231A1A1A,%23332200,%23664400,%23AA7700,%23F5C542&color_background=%230D0D0D
       - name: Push to Output Branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
